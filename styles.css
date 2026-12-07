@@ -498,7 +498,7 @@ nav a:hover {
     grid-template-columns:
         repeat(
             auto-fit,
-            minmax(220px, 1fr)
+            minmax(270px, 1fr)
         );
 
     gap: 20px;
